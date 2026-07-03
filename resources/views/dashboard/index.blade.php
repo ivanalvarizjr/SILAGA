@@ -338,7 +338,7 @@ SILAGA | Dashboard
         }
 
         document.addEventListener('DOMContentLoaded', function() {
-            mapboxgl.accessToken = 'pk.eyJ1IjoieG51eHV6ZGV2IiwiYSI6ImNseXFkdXAxNDA5Y2syanEwZmg3a3liYjgifQ.NptD4HYsiUQGTyKdQscaeg';
+            mapboxgl.accessToken = '{{ config('services.mapbox.token') }}';
 
             var map = new mapboxgl.Map({
                 container: 'map',
